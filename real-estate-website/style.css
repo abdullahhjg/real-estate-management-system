@@ -1,0 +1,106 @@
+/* GLOBAL STYLES */
+
+
+
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+/* NAVBAR */
+/* HERO SECTION */
+
+
+/* PROPERTIES */
+.properties {
+    padding: 40px;
+    text-align: center;
+}
+
+.property-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin: 30px auto 0 auto;
+    max-width: 1200px;
+    align-items: start;
+    justify-items: center; /* center items within each grid cell */
+}
+
+.property-card {
+    background: rgba(255,255,255,0.06);
+    backdrop-filter: blur(8px);
+    padding: 18px;
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,0.08);
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-height: 360px;
+    width: 100%;
+    max-width: 360px; /* keep cards a consistent width and centered */
+}
+
+.property-card img,
+.property-card .carousel-inner img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+}
+
+.property-card h3 { margin: 6px 0 0 0; }
+
+.property-card p { margin: 0; }
+
+.property-card button {
+    margin-top: auto;
+    padding: 12px 16px;
+    border: none;
+    background: linear-gradient(135deg,#ff9f43,#ff7a18);
+    color: white;
+    cursor: pointer;
+    border-radius: 24px;
+    font-weight: 700;
+}
+
+/* Responsive adjustments */
+@media (max-width: 900px) {
+    .property-container { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+    .property-container { grid-template-columns: 1fr; }
+    .property-card { min-height: unset; }
+}
+
+/* FOOTER */
+footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+#searchInput {
+    margin-top: 20px;
+    padding: 10px;
+    width: 60%;
+    max-width: 400px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+
+
+
+
+
